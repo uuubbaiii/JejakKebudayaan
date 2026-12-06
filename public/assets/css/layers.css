@@ -1,0 +1,15 @@
+/* ============================================================
+   LAYERS
+   Urutan layer CSS. HARUS dimuat paling pertama, jangan diubah.
+   ============================================================ */
+@layer tokens, base, atoms, layout, sections, scenes;
+
+/* Penyesuaian Responsif Frame Silsilah */
+.silsilah-wrapper {
+   transition: all 0.3s ease-in-out;
+}
+
+.silsilah-wrapper img {
+   max-width: 100%;
+   height: auto;
+}
